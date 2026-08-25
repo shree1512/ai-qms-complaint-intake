@@ -1,0 +1,8 @@
+To run frontend
+cd qms-frontend
+npm run dev
+
+
+to run backend
+uvicorn main:app --reload
+ensure api key and database keys are present
